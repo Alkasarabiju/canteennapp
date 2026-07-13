@@ -1,0 +1,6 @@
+{
+  "name": "CanteenGo",
+  "description": "A real-time full-stack canteen pre-booking web application featuring live stock sync, student order tracking, and a staff dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
